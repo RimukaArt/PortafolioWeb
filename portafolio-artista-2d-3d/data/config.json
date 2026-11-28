@@ -16,6 +16,88 @@
     },
     "logoUrl": "assets/svg/logo.svg",
     "avatarUrl": "assets/svg/avatar.svg",
+    "softwareSkills": [
+      {
+        "id": "blender",
+        "name": "Blender",
+        "shortCode": "BL",
+        "category": "Modelado 3D & Render",
+        "level": 90,
+        "levelLabel": "Avanzado",
+        "accentColor": "#f97316",
+        "details": "Modelado poligonal, retopología, UVs, rigging básico y render en Cycles/Eevee."
+      },
+      {
+        "id": "maya",
+        "name": "Autodesk Maya",
+        "shortCode": "MY",
+        "category": "Pipeline 3D & Animación",
+        "level": 80,
+        "levelLabel": "Intermedio - Alto",
+        "accentColor": "#06b6d4",
+        "details": "Modelado hard-surface, limpieza de topología para producción y setup de escenas."
+      },
+      {
+        "id": "3dsmax",
+        "name": "3ds Max",
+        "shortCode": "3D",
+        "category": "Entornos & Arquitectura",
+        "level": 75,
+        "levelLabel": "Intermedio",
+        "accentColor": "#14b8a6",
+        "details": "Bloqueo modular de escenarios, modificadores paramétricos y exportación a motores."
+      },
+      {
+        "id": "photoshop",
+        "name": "Adobe Photoshop",
+        "shortCode": "PS",
+        "category": "Concept Art & Texturas 2D",
+        "level": 95,
+        "levelLabel": "Experto",
+        "accentColor": "#3b82f6",
+        "details": "Pintura digital, hojas de personaje, matte painting, composición y edición de mapas."
+      },
+      {
+        "id": "substance-painter",
+        "name": "Substance 3D Painter",
+        "shortCode": "SP",
+        "category": "Texturizado PBR",
+        "level": 88,
+        "levelLabel": "Avanzado",
+        "accentColor": "#ef4444",
+        "details": "Baking de mapas, materiales inteligentes, hand-painted PBR y exportación para UE5/Unity."
+      },
+      {
+        "id": "substance-designer",
+        "name": "Substance 3D Designer",
+        "shortCode": "SD",
+        "category": "Materiales Procedurales",
+        "level": 72,
+        "levelLabel": "Intermedio",
+        "accentColor": "#f59e0b",
+        "details": "Creación de grafos nodales para superficies tileables, altura, rugosidad y desgaste."
+      },
+      {
+        "id": "zbrush",
+        "name": "ZBrush",
+        "shortCode": "ZB",
+        "category": "Escultura Digital",
+        "level": 85,
+        "levelLabel": "Avanzado",
+        "accentColor": "#e11d48",
+        "details": "Esculpido orgánico high-poly, anatomía estilizada, ZRemesher y proyección de detalles."
+      },
+      {
+        "id": "unity",
+        "name": "Unity",
+        "shortCode": "UN",
+        "category": "Motor de Videojuegos",
+        "level": 82,
+        "levelLabel": "Intermedio - Alto",
+        "accentColor": "#a855f7",
+        "details": "Integración de prefabs, iluminación URP/HDRP, shaders, partículas e implementación UI."
+      }
+    ],
     "socials": [
       {
         "name": "ArtStation",

@@ -30,6 +30,10 @@ class ApiService {
 
   async getSiteConfig() { return this._fetchResource('config'); }
   async getArtistProfile() { return (await this.getSiteConfig()).artist; }
+  async getSoftwareSkills() {
+    const artist = await this.getArtistProfile();
+    return artist.softwareSkills || [];
+  }
   async getNavigation() { return (await this.getSiteConfig()).navigation; }
   async getCarouselSlides(sectionId = 'arte') {
     const config = await this.getSiteConfig();

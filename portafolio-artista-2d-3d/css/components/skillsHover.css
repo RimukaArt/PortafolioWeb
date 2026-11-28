@@ -1,0 +1,213 @@
+/* SECCIÓN INTERACTIVA DE SOFTWARES & NIVELES CON HOVER */
+.skills-section {
+  border-bottom: 1px solid var(--color-border-subtle);
+  background: linear-gradient(180deg, rgba(11, 6, 20, 0.35) 0%, rgba(30, 0, 130, 0.22) 100%);
+}
+
+.skills-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.skills-header-row .section-heading {
+  margin-bottom: 0;
+}
+
+.skills-hint {
+  font-size: 0.85rem;
+  color: var(--color-text-secondary);
+  background: rgba(11, 6, 20, 0.55);
+  border: 1px solid var(--color-purple-vivid);
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+}
+
+.skills-hover-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.25rem;
+}
+
+.skill-hover-card {
+  position: relative;
+  background-color: var(--color-surface-card);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.25rem;
+  min-height: 155px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  cursor: pointer;
+  overflow: hidden;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill-hover-card:hover,
+.skill-hover-card:focus-within {
+  transform: translateY(-5px);
+  border-color: var(--sw-color, var(--color-toggle-active));
+  box-shadow: 0 12px 28px rgba(11, 6, 20, 0.65), 0 0 18px color-mix(in srgb, var(--sw-color, #720082) 35%, transparent);
+}
+
+/* Estado visible por defecto */
+.skill-card__front {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.skill-card__badge {
+  width: 50px;
+  height: 50px;
+  border-radius: 12px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 900;
+  font-size: 1.15rem;
+  letter-spacing: 0.5px;
+  color: #ffffff;
+  background: linear-gradient(135deg, var(--sw-color, #720082), rgba(11, 6, 20, 0.9));
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+}
+
+.skill-card__titles h3 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.25;
+}
+
+.skill-card__titles span {
+  font-size: 0.78rem;
+  color: var(--color-text-secondary);
+}
+
+/* Barra de progreso inferior visible siempre y animada en hover */
+.skill-card__meter {
+  margin-top: 1.1rem;
+}
+
+.skill-card__meter-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.78rem;
+  margin-bottom: 0.35rem;
+}
+
+.skill-card__level-label {
+  color: var(--color-toggle-active);
+  font-weight: 700;
+}
+
+.skill-card__percent {
+  color: #ffffff;
+  font-weight: 800;
+}
+
+.skill-card__track {
+  width: 100%;
+  height: 7px;
+  background-color: rgba(11, 6, 20, 0.85);
+  border-radius: 999px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.skill-card__fill {
+  height: 100%;
+  width: var(--sw-level, 0%);
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--color-purple-vivid), var(--sw-color, #facc15));
+  transition: width 0.55s cubic-bezier(0.22, 1, 0.36, 1), filter 0.3s ease;
+}
+
+.skill-hover-card:hover .skill-card__fill {
+  filter: brightness(1.25);
+}
+
+/* Panel desplegable al hacer HOVER con descripción de dominio */
+.skill-card__hover-drawer {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(155deg, rgba(11, 6, 20, 0.96) 0%, rgba(30, 0, 130, 0.95) 100%);
+  backdrop-filter: blur(8px);
+  padding: 1.15rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  opacity: 0;
+  transform: translateY(100%);
+  transition: opacity 0.28s ease, transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.skill-hover-card:hover .skill-card__hover-drawer,
+.skill-hover-card:focus-within .skill-card__hover-drawer {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.drawer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  padding-bottom: 0.45rem;
+  margin-bottom: 0.45rem;
+}
+
+.drawer-header strong {
+  font-size: 0.96rem;
+  color: #ffffff;
+}
+
+.drawer-pill {
+  background-color: var(--sw-color, var(--color-magenta-dark));
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+}
+
+.drawer-desc {
+  font-size: 0.82rem;
+  line-height: 1.45;
+  color: #e9d5ff;
+}
+
+.drawer-bar-wrap {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 0.5rem;
+}
+
+.drawer-bar-wrap .skill-card__track {
+  flex: 1;
+  height: 6px;
+}
+
+.drawer-bar-wrap span {
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: var(--color-toggle-active);
+}
+
+@media (max-width: 1100px) {
+  .skills-hover-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 560px) {
+  .skills-hover-grid { grid-template-columns: 1fr; }
+}

@@ -1,4 +1,4 @@
-/* HERO SHOWCASE FULL-SCREEN (Imagen principal + Nombre estilizado) */
+/* HERO SHOWCASE FULL-SCREEN */
 .hero-showcase {
   position: relative;
   width: 100%;
@@ -26,7 +26,6 @@
   to { transform: scale(1.07); }
 }
 
-/* Viñeta cinematográfica que deja lucir la obra a la derecha y da contraste al nombre a la izquierda */
 .hero-showcase__vignette {
   position: absolute;
   inset: 0;
@@ -71,7 +70,6 @@
   box-shadow: 0 0 10px var(--color-toggle-active);
 }
 
-/* Nombre principal llamativo con gradiente luminoso y resplandor */
 .hero-artist-name {
   font-size: clamp(3rem, 7.5vw, 6.25rem);
   font-weight: 900;
@@ -142,7 +140,6 @@
   border-color: #f0abfc;
 }
 
-/* Etiqueta flotante de la obra destacada en la esquina inferior derecha */
 .hero-artwork-tag {
   position: absolute;
   right: var(--content-gutter);
@@ -165,12 +162,9 @@
   font-weight: 700;
 }
 
-.hero-artwork-tag strong {
-  font-size: 0.98rem;
-  color: #ffffff;
-}
+.hero-artwork-tag strong { font-size: 0.98rem; color: #ffffff; }
 
-/* Sobre mí debajo del Hero */
+/* Sobre mí */
 .artist-intro {
   display: grid;
   grid-template-columns: 1.35fr 0.65fr;

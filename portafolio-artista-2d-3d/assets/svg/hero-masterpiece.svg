@@ -23,47 +23,30 @@
       <stop offset="100%" stop-color="#16062c" stop-opacity="0.98"/>
     </linearGradient>
   </defs>
-
-  <!-- Fondo atmosférico -->
   <rect width="1920" height="1080" fill="url(#skyGrad)"/>
   <rect width="1920" height="1080" fill="url(#eclipseGlow)"/>
-
-  <!-- Anillos orbitales / geometría sagrada 3D -->
   <g fill="none" stroke="#f0abfc" stroke-opacity="0.25">
     <circle cx="1380" cy="450" r="320" stroke-width="2"/>
     <circle cx="1380" cy="450" r="245" stroke-width="1.2" stroke-dasharray="12 10"/>
     <circle cx="1380" cy="450" r="410" stroke-width="1" stroke-dasharray="4 14"/>
     <ellipse cx="1380" cy="450" rx="520" ry="130" transform="rotate(-18 1380 450)" stroke-width="1.5" stroke-opacity="0.35"/>
   </g>
-
-  <!-- Luna / Núcleo energético -->
   <circle cx="1380" cy="450" r="155" fill="#120426" stroke="#f5d0fe" stroke-width="2.5" stroke-opacity="0.75"/>
   <circle cx="1380" cy="450" r="142" fill="url(#eclipseGlow)"/>
-
-  <!-- Montañas / Siluetas de entorno lejano -->
   <polygon points="0,1080 0,760 280,620 560,790 890,580 1240,770 1560,540 1920,730 1920,1080" fill="#120529" opacity="0.85"/>
   <polygon points="0,1080 0,840 420,710 780,870 1160,680 1540,850 1920,690 1920,1080" fill="#090314" opacity="0.95"/>
-
-  <!-- Monolitos de cristal estilizados (Protagonista visual a la derecha) -->
   <g>
     <polygon points="1380,220 1465,440 1425,860 1335,860 1295,440" fill="url(#crystal1)" stroke="#f5d0fe" stroke-width="1.5"/>
     <polygon points="1380,220 1465,440 1380,520" fill="#ffffff" fill-opacity="0.18"/>
     <polygon points="1245,360 1310,510 1285,890 1205,890 1185,510" fill="url(#crystal2)" stroke="#fbcfe8" stroke-width="1.2"/>
     <polygon points="1510,330 1580,490 1550,900 1470,900 1450,490" fill="url(#crystal2)" stroke="#fbcfe8" stroke-width="1.2"/>
-    <!-- Cristales flotantes -->
     <polygon points="1130,310 1155,360 1130,410 1105,360" fill="url(#crystal1)" stroke="#ffffff" stroke-width="1"/>
     <polygon points="1635,270 1665,330 1635,390 1605,330" fill="url(#crystal2)" stroke="#ffffff" stroke-width="1"/>
     <polygon points="1260,180 1278,215 1260,250 1242,215" fill="#f0abfc" fill-opacity="0.7"/>
   </g>
-
-  <!-- Partículas brillantes -->
   <g fill="#ffffff" opacity="0.75">
-    <circle cx="1050" cy="260" r="2.5"/>
-    <circle cx="1190" cy="440" r="3"/>
-    <circle cx="1580" cy="210" r="2"/>
-    <circle cx="1710" cy="480" r="3.5"/>
-    <circle cx="1310" cy="610" r="2.5"/>
-    <circle cx="940" cy="390" r="2"/>
+    <circle cx="1050" cy="260" r="2.5"/><circle cx="1190" cy="440" r="3"/><circle cx="1580" cy="210" r="2"/>
+    <circle cx="1710" cy="480" r="3.5"/><circle cx="1310" cy="610" r="2.5"/><circle cx="940" cy="390" r="2"/>
     <circle cx="1470" cy="660" r="3"/>
   </g>
 </svg>

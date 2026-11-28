@@ -21,12 +21,7 @@
   flex-shrink: 0;
 }
 
-.carousel-slide img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
+.carousel-slide img { width: 100%; height: 100%; object-fit: cover; display: block; }
 
 .carousel-slide__caption {
   position: absolute;
@@ -81,11 +76,7 @@
   transition: var(--transition);
 }
 
-.carousel-btn:hover {
-  background-color: var(--color-magenta-dark);
-  border-color: #ffffff;
-}
-
+.carousel-btn:hover { background-color: var(--color-magenta-dark); border-color: #ffffff; }
 .carousel-btn--prev { left: 1rem; }
 .carousel-btn--next { right: 1rem; }
 

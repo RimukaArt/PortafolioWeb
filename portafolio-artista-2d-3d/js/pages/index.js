@@ -1,13 +1,15 @@
 import { apiService } from '../services/apiService.js';
 import { renderNavbar } from '../components/navbar.js';
 import { renderFooter } from '../components/footer.js';
+import { renderSoftwareSkills } from '../components/skillsHover.js';
 import { createProjectCard } from '../components/projectCard.js';
 import { initLightboxModal } from '../components/lightboxModal.js';
 
 document.addEventListener('DOMContentLoaded', async () => {
   await Promise.all([
     renderNavbar('inicio'),
-    renderFooter()
+    renderFooter(),
+    renderSoftwareSkills('software-skills-grid')
   ]);
   const openModal = initLightboxModal();
 
@@ -16,7 +18,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     apiService.getFeaturedProjects()
   ]);
 
-  // Poblar Hero Full-Screen
+  // Hero Full-Screen
   const hero = artist.heroBanner || {};
   document.getElementById('hero-bg-img').src = hero.image || '';
   document.getElementById('hero-eyebrow').textContent = hero.eyebrow || '';
@@ -29,13 +31,13 @@ document.addEventListener('DOMContentLoaded', async () => {
   document.getElementById('hero-cta-secondary').href = hero.ctaSecondaryHref || '#featured-section';
   document.getElementById('hero-artwork-title').textContent = hero.highlightTitle || '';
 
-  // Poblar sección Sobre Mí
+  // Sobre mí
   document.getElementById('artist-role').textContent = artist.role;
   document.getElementById('artist-name-bio').textContent = `Sobre ${artist.fullName}`;
   document.getElementById('artist-bio').textContent = artist.bioShort;
   document.getElementById('artist-avatar-img').src = artist.avatarUrl;
 
-  // Poblar Proyectos Destacados
+  // Proyectos Destacados
   const grid = document.getElementById('featured-grid');
   featured.slice(0, 4).forEach((project) => {
     grid.appendChild(createProjectCard(project, openModal));

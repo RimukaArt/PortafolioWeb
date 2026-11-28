@@ -17,7 +17,6 @@
 }
 
 .navbar-logo { height: 36px; display: block; }
-
 .navbar-links { display: flex; gap: 0.85rem; align-items: center; }
 
 .nav-link {

@@ -111,7 +111,7 @@
       "featured": false,
       "year": 2025,
       "software": [
-        "Blender",
+        "3ds Max",
         "Substance Painter"
       ],
       "description": "Concepto hard-surface modular pensado para animación mecánica.",
@@ -126,11 +126,11 @@
       "featured": true,
       "year": 2026,
       "software": [
-        "Unreal Engine 5",
+        "Unity",
         "Blender",
         "Substance Designer"
       ],
-      "description": "Entorno modular iluminado en tiempo real con Lumen y materiales procedurales.",
+      "description": "Entorno modular iluminado en tiempo real en Unity URP y materiales procedurales.",
       "thumbnail": "assets/svg/thumb-3d-env-1.svg",
       "aspectRatio": "square"
     },
@@ -142,8 +142,8 @@
       "featured": false,
       "year": 2025,
       "software": [
-        "Unreal Engine 5",
-        "Blender"
+        "3ds Max",
+        "Unity"
       ],
       "description": "Escenario cyberpunk atmosférico con niebla volumétrica y reflejos húmedos.",
       "thumbnail": "assets/svg/thumb-3d-env-2.svg",
@@ -158,7 +158,7 @@
       "year": 2026,
       "software": [
         "ZBrush",
-        "Blender",
+        "Maya",
         "Substance Painter"
       ],
       "description": "Personaje estilizado game-ready (28k tris) con rigging facial básico.",
@@ -205,7 +205,7 @@
       "featured": false,
       "year": 2025,
       "software": [
-        "Blender",
+        "3ds Max",
         "Substance Painter"
       ],
       "description": "Arma cuerpo a cuerpo optimizada para motores móviles y PC.",
@@ -235,7 +235,7 @@
       "year": 2025,
       "software": [
         "ZBrush",
-        "KeyShot"
+        "Blender"
       ],
       "description": "Escultura digital de criatura completa con presentación clay y matcap.",
       "thumbnail": "assets/svg/thumb-3d-sculpt-2.svg",
@@ -249,7 +249,7 @@
       "featured": false,
       "year": 2026,
       "software": [
-        "Blender Cycles",
+        "Blender",
         "Photoshop"
       ],
       "description": "Render cinematográfico con iluminación dramática de tres puntos y postprocesado.",
@@ -264,8 +264,8 @@
       "featured": false,
       "year": 2025,
       "software": [
-        "Marmoset Toolbag 4",
-        "Blender"
+        "Maya",
+        "Substance Designer"
       ],
       "description": "Estudio de materiales translúcidos, vidrio y emisión en tiempo real.",
       "thumbnail": "assets/svg/thumb-3d-render-2.svg",
@@ -279,9 +279,8 @@
       "category": "Game UI / UX",
       "year": 2026,
       "software": [
-        "Figma",
-        "Illustrator",
-        "Photoshop"
+        "Photoshop",
+        "Unity"
       ],
       "summary": "Sistema de interfaz modular para RPG de fantasía oscura. Diseñado con jerarquía visual clara, iconografía vectorial personalizada y estados interactivos de alto contraste.",
       "thumbnail": "assets/svg/ui-project-1.svg"
@@ -292,8 +291,8 @@
       "category": "App & Web UI",
       "year": 2025,
       "software": [
-        "Figma",
-        "CSS Grid"
+        "Photoshop",
+        "Unity"
       ],
       "summary": "Interfaz de tienda y biblioteca de videojuegos inspirada en plataformas digitales modernas con tarjetas de alto impacto visual.",
       "thumbnail": "assets/svg/ui-project-2.svg"
@@ -305,7 +304,7 @@
       "title": "Echoes of the Violet Abyss",
       "genre": "Action Platformer 2.5D",
       "role": "Lead 2D/3D Artist & UI Designer",
-      "engine": "Unreal Engine 5",
+      "engine": "Unity URP",
       "year": 2026,
       "summary": "Videojuego de exploración y plataformas en un mundo subterráneo cristalino. Responsable de la dirección de arte, modelado de personajes principales, entornos modulares y diseño de interfaz.",
       "thumbnail": "assets/svg/game-project-1.svg"
@@ -315,7 +314,7 @@
       "title": "Crimson Relic: Dungeon Crawler",
       "genre": "Roguelike Isométrico 3D",
       "role": "Environment & Prop Artist",
-      "engine": "Unity URP",
+      "engine": "Unity HDRP",
       "year": 2025,
       "summary": "Proyecto indie enfocado en combate táctico por turnos. Creación de más de 40 assets modulares de mazmorra, shaders estilizados e iluminación atmosférica.",
       "thumbnail": "assets/svg/game-project-2.svg"
