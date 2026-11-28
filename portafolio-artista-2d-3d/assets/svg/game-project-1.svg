@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520">
+  <defs>
+    <linearGradient id="bg-game_project_1_svg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e0082"/>
+      <stop offset="55%" stop-color="#480082"/>
+      <stop offset="100%" stop-color="#820050"/>
+    </linearGradient>
+    <radialGradient id="glow-game_project_1_svg" cx="75%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#ff2a9d" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#0b0614" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg-game_project_1_svg)"/>
+  <rect width="800" height="520" fill="url(#glow-game_project_1_svg)"/>
+  <g opacity="0.22" stroke="#ffffff" stroke-width="1.2" fill="none">
+    <circle cx="608.0" cy="182.0" r="166.4"/>
+    <circle cx="192.0" cy="338.0" r="93.6"/>
+    <polygon points="280.0,442.0 416.0,93.6 576.0,442.0"/>
+    <line x1="0" y1="260.0" x2="800" y2="260.0" stroke-dasharray="8 8"/>
+  </g>
+  <rect x="24" y="436" width="752" height="60" rx="8" fill="#0d0618" fill-opacity="0.72" stroke="#720082" stroke-width="1"/>
+  <text x="40" y="464" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#f5f0ff">Echoes of the Violet Abyss</text>
+  <text x="40" y="484" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#c4b5fd">Action Platformer 2.5D • UE5</text>
+</svg>

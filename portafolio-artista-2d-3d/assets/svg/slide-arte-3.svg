@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 520" width="1600" height="520">
+  <defs>
+    <linearGradient id="bg-slide_arte_3_svg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e0082"/>
+      <stop offset="55%" stop-color="#820050"/>
+      <stop offset="100%" stop-color="#820002"/>
+    </linearGradient>
+    <radialGradient id="glow-slide_arte_3_svg" cx="75%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#ff2a9d" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#0b0614" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="520" fill="url(#bg-slide_arte_3_svg)"/>
+  <rect width="1600" height="520" fill="url(#glow-slide_arte_3_svg)"/>
+  <g opacity="0.22" stroke="#ffffff" stroke-width="1.2" fill="none">
+    <circle cx="1216.0" cy="182.0" r="166.4"/>
+    <circle cx="384.0" cy="338.0" r="93.6"/>
+    <polygon points="560.0,442.0 832.0,93.6 1152.0,442.0"/>
+    <line x1="0" y1="260.0" x2="1600" y2="260.0" stroke-dasharray="8 8"/>
+  </g>
+</svg>

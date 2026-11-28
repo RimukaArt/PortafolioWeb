@@ -1,0 +1,110 @@
+{
+  "artist": {
+    "brandName": "Portafolio X",
+    "fullName": "Alex Rivera",
+    "role": "Artista Concept 2D & Modelador 3D",
+    "tagline": "Creación de mundos inmersivos, personajes estilizados y assets listos para producción de videojuegos.",
+    "bioShort": "Artista digital especializado en desarrollo visual 2D y esculpido/modelado 3D para videojuegos e industria del entretenimiento. Apasionado por la narrativa visual, el diseño de personajes y la creación de entornos atmosféricos.",
+    "heroBanner": {
+      "image": "assets/svg/hero-masterpiece.svg",
+      "eyebrow": "OBRA PRINCIPAL • PORTAFOLIO 2026",
+      "highlightTitle": "Santuario de Cristal Carmesí",
+      "ctaPrimaryLabel": "Explorar Galería 2D / 3D",
+      "ctaPrimaryHref": "arte.html",
+      "ctaSecondaryLabel": "Ver Proyectos",
+      "ctaSecondaryHref": "#featured-section"
+    },
+    "logoUrl": "assets/svg/logo.svg",
+    "avatarUrl": "assets/svg/avatar.svg",
+    "socials": [
+      {
+        "name": "ArtStation",
+        "url": "https://artstation.com"
+      },
+      {
+        "name": "Behance",
+        "url": "https://behance.net"
+      },
+      {
+        "name": "Instagram",
+        "url": "https://instagram.com"
+      },
+      {
+        "name": "LinkedIn",
+        "url": "https://linkedin.com"
+      }
+    ]
+  },
+  "navigation": [
+    {
+      "id": "inicio",
+      "label": "Inicio",
+      "href": "index.html"
+    },
+    {
+      "id": "arte",
+      "label": "Arte",
+      "href": "arte.html"
+    },
+    {
+      "id": "ui",
+      "label": "UI",
+      "href": "ui.html"
+    },
+    {
+      "id": "juegos",
+      "label": "Juegos",
+      "href": "juegos.html"
+    }
+  ],
+  "carousels": {
+    "arte": [
+      {
+        "image": "assets/svg/slide-arte-1.svg",
+        "eyebrow": "GALERÍA 2D & 3D",
+        "title": "Concept Art, Line Art & Pintura Digital",
+        "subtitle": "Del boceto inicial al render final de producción."
+      },
+      {
+        "image": "assets/svg/slide-arte-2.svg",
+        "eyebrow": "PRODUCCIÓN 3D",
+        "title": "Personajes, Escultura ZBrush & Assets PBR",
+        "subtitle": "Modelos optimizados listos para motores de videojuegos."
+      },
+      {
+        "image": "assets/svg/slide-arte-3.svg",
+        "eyebrow": "LOOKDEV & RENDER",
+        "title": "Iluminación Cinematográfica en Cycles & UE5",
+        "subtitle": "Estudios de materiales, shaders estilizados y composición."
+      }
+    ],
+    "ui": [
+      {
+        "image": "assets/svg/slide-ui-1.svg",
+        "eyebrow": "GAME UI / UX DESIGN",
+        "title": "Interfaces Inmersivas & Sistemas HUD",
+        "subtitle": "Diseño funcional centrado en la experiencia del jugador."
+      },
+      {
+        "image": "assets/svg/slide-ui-2.svg",
+        "eyebrow": "DESIGN SYSTEMS",
+        "title": "Iconografía Vectorial & Menús Diegéticos",
+        "subtitle": "Prototipado interactivo de alto contraste."
+      }
+    ],
+    "juegos": [
+      {
+        "image": "assets/svg/slide-juegos-1.svg",
+        "eyebrow": "VIDEOJUEGOS & PROTOTIPOS",
+        "title": "Echoes of the Violet Abyss",
+        "subtitle": "Dirección de arte, personajes y entornos modulares en Unreal Engine 5."
+      },
+      {
+        "image": "assets/svg/slide-juegos-2.svg",
+        "eyebrow": "INDIE GAME DEV",
+        "title": "Crimson Relic: Dungeon Crawler",
+        "subtitle": "Más de 40 assets 3D modulares e iluminación atmosférica."
+      }
+    ]
+  }
+}

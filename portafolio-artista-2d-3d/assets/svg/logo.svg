@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48" width="220" height="48">
+  <defs>
+    <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#720082"/>
+      <stop offset="50%" stop-color="#820050"/>
+      <stop offset="100%" stop-color="#820002"/>
+    </linearGradient>
+  </defs>
+  <polygon points="24,4 42,14 42,34 24,44 6,34 6,14" fill="url(#logoGrad)" stroke="#d946ef" stroke-width="1.5"/>
+  <polygon points="24,11 35,24 24,37 13,24" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+  <circle cx="24" cy="24" r="3.5" fill="#ffffff"/>
+  <text x="54" y="30" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="800" letter-spacing="1" fill="#ffffff">PORTAFOLIO <tspan fill="#d946ef">X</tspan></text>
+</svg>

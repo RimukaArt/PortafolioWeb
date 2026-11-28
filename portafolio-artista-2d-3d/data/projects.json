@@ -1,0 +1,324 @@
+{
+  "projects": [
+    {
+      "id": "art-2d-01",
+      "title": "Santuario de Cristal Carmesí",
+      "dimension": "2D",
+      "category": "concept art",
+      "featured": true,
+      "year": 2026,
+      "software": [
+        "Photoshop",
+        "Blender"
+      ],
+      "description": "Exploración atmosférica de iluminación púrpura y magenta para un templo subterráneo olvidado.",
+      "thumbnail": "assets/svg/thumb-2d-concept-1.svg",
+      "aspectRatio": "square"
+    },
+    {
+      "id": "art-2d-02",
+      "title": "Valkiria Cibernética - Hoja de Personaje",
+      "dimension": "2D",
+      "category": "concept art",
+      "featured": true,
+      "year": 2026,
+      "software": [
+        "Photoshop",
+        "Procreate"
+      ],
+      "description": "Diseño de vestuario, paleta de color y variaciones de silueta para protagonista de acción RPG.",
+      "thumbnail": "assets/svg/thumb-2d-concept-2.svg",
+      "aspectRatio": "square"
+    },
+    {
+      "id": "art-2d-03",
+      "title": "Estudio de Tinta: Guerreros del Vacío",
+      "dimension": "2D",
+      "category": "Line art",
+      "featured": false,
+      "year": 2025,
+      "software": [
+        "Procreate",
+        "Clip Studio Paint"
+      ],
+      "description": "Línea limpia y alto contraste enfocada en dinamismo anatómico y lectura de formas.",
+      "thumbnail": "assets/svg/thumb-2d-line-1.svg",
+      "aspectRatio": "square"
+    },
+    {
+      "id": "art-2d-04",
+      "title": "Criaturas Abisales - Bocetos de Línea",
+      "dimension": "2D",
+      "category": "Line art",
+      "featured": false,
+      "year": 2025,
+      "software": [
+        "Procreate"
+      ],
+      "description": "Exploración morfológica de fauna bioluminiscente mediante line art expresivo.",
+      "thumbnail": "assets/svg/thumb-2d-line-2.svg",
+      "aspectRatio": "square"
+    },
+    {
+      "id": "art-2d-05",
+      "title": "Retrato Nocturno: La Hechicera",
+      "dimension": "2D",
+      "category": "Render",
+      "featured": true,
+      "year": 2026,
+      "software": [
+        "Photoshop"
+      ],
+      "description": "Pintura digital finalizada con énfasis en subsurface scattering e iluminación de rebote magenta.",
+      "thumbnail": "assets/svg/thumb-2d-render-1.svg",
+      "aspectRatio": "square"
+    },
+    {
+      "id": "art-2d-06",
+      "title": "Ciudadela Astral al Amanecer",
+      "dimension": "2D",
+      "category": "Render",
+      "featured": false,
+      "year": 2025,
+      "software": [
+        "Photoshop",
+        "Blender"
+      ],
+      "description": "Key art promocional combinando matte painting y bloqueos 3D.",
+      "thumbnail": "assets/svg/thumb-2d-render-2.svg",
+      "aspectRatio": "square"
+    },
+    {
+      "id": "art-3d-01",
+      "title": "Altar Arcano - Blockout & Concept 3D",
+      "dimension": "3D",
+      "category": "concept art",
+      "featured": false,
+      "year": 2026,
+      "software": [
+        "Blender",
+        "Photoshop"
+      ],
+      "description": "Previsualización espacial 3D con overpaint para validar escala y composición.",
+      "thumbnail": "assets/svg/thumb-3d-concept-1.svg",
+      "aspectRatio": "square"
+    },
+    {
+      "id": "art-3d-02",
+      "title": "Dron Centinela Modelo IX",
+      "dimension": "3D",
+      "category": "concept art",
+      "featured": false,
+      "year": 2025,
+      "software": [
+        "Blender",
+        "Substance Painter"
+      ],
+      "description": "Concepto hard-surface modular pensado para animación mecánica.",
+      "thumbnail": "assets/svg/thumb-3d-concept-2.svg",
+      "aspectRatio": "square"
+    },
+    {
+      "id": "art-3d-03",
+      "title": "Ruinas del Observatorio Estelar",
+      "dimension": "3D",
+      "category": "Escenarios",
+      "featured": true,
+      "year": 2026,
+      "software": [
+        "Unreal Engine 5",
+        "Blender",
+        "Substance Designer"
+      ],
+      "description": "Entorno modular iluminado en tiempo real con Lumen y materiales procedurales.",
+      "thumbnail": "assets/svg/thumb-3d-env-1.svg",
+      "aspectRatio": "square"
+    },
+    {
+      "id": "art-3d-04",
+      "title": "Callejón Neón Subterráneo",
+      "dimension": "3D",
+      "category": "Escenarios",
+      "featured": false,
+      "year": 2025,
+      "software": [
+        "Unreal Engine 5",
+        "Blender"
+      ],
+      "description": "Escenario cyberpunk atmosférico con niebla volumétrica y reflejos húmedos.",
+      "thumbnail": "assets/svg/thumb-3d-env-2.svg",
+      "aspectRatio": "square"
+    },
+    {
+      "id": "art-3d-05",
+      "title": "Kaelen - Cazador de Sombras",
+      "dimension": "3D",
+      "category": "Personajes",
+      "featured": false,
+      "year": 2026,
+      "software": [
+        "ZBrush",
+        "Blender",
+        "Substance Painter"
+      ],
+      "description": "Personaje estilizado game-ready (28k tris) con rigging facial básico.",
+      "thumbnail": "assets/svg/thumb-3d-char-1.svg",
+      "aspectRatio": "square"
+    },
+    {
+      "id": "art-3d-06",
+      "title": "Autómata Alquimista",
+      "dimension": "3D",
+      "category": "Personajes",
+      "featured": false,
+      "year": 2025,
+      "software": [
+        "ZBrush",
+        "Maya",
+        "Substance Painter"
+      ],
+      "description": "Personaje NPC con texturas hand-painted y shaders metálicos estilizados.",
+      "thumbnail": "assets/svg/thumb-3d-char-2.svg",
+      "aspectRatio": "square"
+    },
+    {
+      "id": "art-3d-07",
+      "title": "Grimorio Sellado & Reliquias",
+      "dimension": "3D",
+      "category": "Assets",
+      "featured": false,
+      "year": 2026,
+      "software": [
+        "Blender",
+        "ZBrush",
+        "Substance Painter"
+      ],
+      "description": "Set de props hero para inventario interactivo con mapas PBR 4K.",
+      "thumbnail": "assets/svg/thumb-3d-asset-1.svg",
+      "aspectRatio": "square"
+    },
+    {
+      "id": "art-3d-08",
+      "title": "Espada Rúnica Carmesí",
+      "dimension": "3D",
+      "category": "Assets",
+      "featured": false,
+      "year": 2025,
+      "software": [
+        "Blender",
+        "Substance Painter"
+      ],
+      "description": "Arma cuerpo a cuerpo optimizada para motores móviles y PC.",
+      "thumbnail": "assets/svg/thumb-3d-asset-2.svg",
+      "aspectRatio": "square"
+    },
+    {
+      "id": "art-3d-09",
+      "title": "Busto: Guardián Ancestral (ZBrush High-Poly)",
+      "dimension": "3D",
+      "category": "Escultura",
+      "featured": false,
+      "year": 2026,
+      "software": [
+        "ZBrush"
+      ],
+      "description": "Escultura orgánica detallada centrada en anatomía estilizada y desgaste en piedra.",
+      "thumbnail": "assets/svg/thumb-3d-sculpt-1.svg",
+      "aspectRatio": "wide"
+    },
+    {
+      "id": "art-3d-10",
+      "title": "Dragón de Obsidiana - Estudio Anatómico",
+      "dimension": "3D",
+      "category": "Escultura",
+      "featured": false,
+      "year": 2025,
+      "software": [
+        "ZBrush",
+        "KeyShot"
+      ],
+      "description": "Escultura digital de criatura completa con presentación clay y matcap.",
+      "thumbnail": "assets/svg/thumb-3d-sculpt-2.svg",
+      "aspectRatio": "wide"
+    },
+    {
+      "id": "art-3d-11",
+      "title": "Trono del Eclipse - Cycles Render",
+      "dimension": "3D",
+      "category": "Renders",
+      "featured": false,
+      "year": 2026,
+      "software": [
+        "Blender Cycles",
+        "Photoshop"
+      ],
+      "description": "Render cinematográfico con iluminación dramática de tres puntos y postprocesado.",
+      "thumbnail": "assets/svg/thumb-3d-render-1.svg",
+      "aspectRatio": "square"
+    },
+    {
+      "id": "art-3d-12",
+      "title": "Laboratorio de Pociones - Lookdev",
+      "dimension": "3D",
+      "category": "Renders",
+      "featured": false,
+      "year": 2025,
+      "software": [
+        "Marmoset Toolbag 4",
+        "Blender"
+      ],
+      "description": "Estudio de materiales translúcidos, vidrio y emisión en tiempo real.",
+      "thumbnail": "assets/svg/thumb-3d-render-2.svg",
+      "aspectRatio": "square"
+    }
+  ],
+  "uiShowcase": [
+    {
+      "id": "ui-01",
+      "title": "HUD & Inventario RPG Oscuro",
+      "category": "Game UI / UX",
+      "year": 2026,
+      "software": [
+        "Figma",
+        "Illustrator",
+        "Photoshop"
+      ],
+      "summary": "Sistema de interfaz modular para RPG de fantasía oscura. Diseñado con jerarquía visual clara, iconografía vectorial personalizada y estados interactivos de alto contraste.",
+      "thumbnail": "assets/svg/ui-project-1.svg"
+    },
+    {
+      "id": "ui-02",
+      "title": "Catálogo Digital & Launcher Gamer",
+      "category": "App & Web UI",
+      "year": 2025,
+      "software": [
+        "Figma",
+        "CSS Grid"
+      ],
+      "summary": "Interfaz de tienda y biblioteca de videojuegos inspirada en plataformas digitales modernas con tarjetas de alto impacto visual.",
+      "thumbnail": "assets/svg/ui-project-2.svg"
+    }
+  ],
+  "gamesShowcase": [
+    {
+      "id": "game-01",
+      "title": "Echoes of the Violet Abyss",
+      "genre": "Action Platformer 2.5D",
+      "role": "Lead 2D/3D Artist & UI Designer",
+      "engine": "Unreal Engine 5",
+      "year": 2026,
+      "summary": "Videojuego de exploración y plataformas en un mundo subterráneo cristalino. Responsable de la dirección de arte, modelado de personajes principales, entornos modulares y diseño de interfaz.",
+      "thumbnail": "assets/svg/game-project-1.svg"
+    },
+    {
+      "id": "game-02",
+      "title": "Crimson Relic: Dungeon Crawler",
+      "genre": "Roguelike Isométrico 3D",
+      "role": "Environment & Prop Artist",
+      "engine": "Unity URP",
+      "year": 2025,
+      "summary": "Proyecto indie enfocado en combate táctico por turnos. Creación de más de 40 assets modulares de mazmorra, shaders estilizados e iluminación atmosférica.",
+      "thumbnail": "assets/svg/game-project-2.svg"
+    }
+  ]
+}

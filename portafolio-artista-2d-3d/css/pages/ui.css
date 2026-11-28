@@ -1,0 +1,20 @@
+.ui-showcase-list { display: flex; flex-direction: column; gap: 2.5rem; }
+
+.ui-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+  align-items: center;
+  background-color: var(--color-surface-card);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.75rem;
+}
+
+.ui-row__media img { width: 100%; border-radius: 8px; display: block; }
+.ui-row__content h3 { font-size: 1.45rem; margin: 0.45rem 0 0.85rem; }
+.ui-row__content p { color: var(--color-text-secondary); margin-bottom: 1.15rem; font-size: 1.02rem; }
+
+@media (max-width: 768px) {
+  .ui-row { grid-template-columns: 1fr; }
+}

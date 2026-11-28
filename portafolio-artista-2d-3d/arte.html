@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portafolio X | Galería de Arte 2D & 3D</title>
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/components/navbar.css" />
+  <link rel="stylesheet" href="css/components/carousel.css" />
+  <link rel="stylesheet" href="css/components/cards.css" />
+  <link rel="stylesheet" href="css/components/modal.css" />
+  <link rel="stylesheet" href="css/pages/arte.css" />
+</head>
+<body>
+  <header id="main-navbar"></header>
+  <main class="page-shell">
+    <section id="hero-carousel" class="hero-carousel" aria-label="Carrusel de Arte 2D y 3D"></section>
+    <div class="dimension-switch-bar">
+      <div class="dimension-toggle" role="tablist" aria-label="Selector de dimensión artística">
+        <button class="toggle-pill active" data-dim="2D" role="tab" aria-selected="true">2D</button>
+        <button class="toggle-pill" data-dim="3D" role="tab" aria-selected="false">3D</button>
+      </div>
+    </div>
+    <div id="arte-categories-container" class="content-section"></div>
+  </main>
+  <footer id="main-footer"></footer>
+  <script type="module" src="js/pages/arte.js"></script>
+</body>
+</html>

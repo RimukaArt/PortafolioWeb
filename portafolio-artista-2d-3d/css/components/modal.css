@@ -1,0 +1,43 @@
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+.lightbox.hidden { display: none; }
+.lightbox__backdrop {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(11, 6, 20, 0.88);
+  backdrop-filter: blur(4px);
+}
+.lightbox__dialog {
+  position: relative;
+  z-index: 101;
+  background-color: var(--color-surface-card);
+  border: 1px solid var(--color-purple-vivid);
+  border-radius: var(--radius-lg);
+  max-width: 900px;
+  width: 100%;
+  overflow: hidden;
+}
+.lightbox__close {
+  position: absolute;
+  top: 0.85rem;
+  right: 1rem;
+  background: var(--color-crimson-dark);
+  color: #fff;
+  border: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  font-size: 1.35rem;
+  cursor: pointer;
+}
+.lightbox__content img { width: 100%; max-height: 500px; object-fit: cover; display: block; }
+.lightbox__info { padding: 1.5rem; }
+.lightbox__info h2 { margin: 0.35rem 0 0.75rem; }
+.lightbox__info p { color: var(--color-text-secondary); margin-bottom: 1rem; }

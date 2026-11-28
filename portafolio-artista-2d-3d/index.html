@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex Rivera | Artista 2D & 3D - Portafolio</title>
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/components/navbar.css" />
+  <link rel="stylesheet" href="css/components/cards.css" />
+  <link rel="stylesheet" href="css/components/modal.css" />
+  <link rel="stylesheet" href="css/pages/index.css" />
+</head>
+<body>
+  <header id="main-navbar"></header>
+
+  <main class="page-shell">
+    <!-- Imagen principal a pantalla completa con nombre llamativo -->
+    <section class="hero-showcase" aria-label="Presentación principal">
+      <img id="hero-bg-img" class="hero-showcase__bg" src="" alt="Obra principal del artista" />
+      <div class="hero-showcase__vignette"></div>
+
+      <div class="hero-showcase__content">
+        <div class="hero-badge">
+          <span class="hero-badge__dot"></span>
+          <span id="hero-eyebrow"></span>
+        </div>
+        <h1 id="hero-artist-name" class="hero-artist-name"></h1>
+        <p id="hero-artist-role" class="hero-artist-role"></p>
+        <p id="hero-artist-tagline" class="hero-artist-tagline"></p>
+        <div class="hero-actions">
+          <a id="hero-cta-primary" href="arte.html" class="btn-hero-primary">Explorar Galería 2D / 3D</a>
+          <a id="hero-cta-secondary" href="#featured-section" class="btn-hero-secondary">Ver Proyectos</a>
+        </div>
+      </div>
+
+      <div class="hero-artwork-tag">
+        <span>Obra destacada</span>
+        <strong id="hero-artwork-title"></strong>
+      </div>
+    </section>
+
+    <section class="content-section artist-intro" id="artist-intro">
+      <div class="artist-intro__text">
+        <span class="badge-dim" id="artist-role"></span>
+        <h2 id="artist-name-bio"></h2>
+        <p id="artist-bio"></p>
+      </div>
+      <div class="artist-intro__avatar">
+        <img id="artist-avatar-img" src="" alt="Retrato del artista" />
+      </div>
+    </section>
+
+    <section class="content-section" id="featured-section">
+      <h2 class="section-heading">Proyectos Destacados (2D & 3D)</h2>
+      <div id="featured-grid" class="grid-2x2"></div>
+    </section>
+  </main>
+
+  <footer id="main-footer"></footer>
+  <script type="module" src="js/pages/index.js"></script>
+</body>
+</html>

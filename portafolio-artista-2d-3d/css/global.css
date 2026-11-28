@@ -1,0 +1,97 @@
+:root {
+  --color-purple-vivid: #720082;
+  --color-purple-deep: #480082;
+  --color-magenta-dark: #820050;
+  --color-indigo-deep: #1e0082;
+  --color-crimson-dark: #820002;
+  --color-bg-base: #0b0614;
+  --color-surface-card: #160a2c;
+  --color-text-primary: #f8f5ff;
+  --color-text-secondary: #cbbbe6;
+  --color-toggle-active: #facc15;
+  --color-border-subtle: rgba(114, 0, 130, 0.5);
+  --content-gutter: clamp(1.25rem, 4vw, 4rem);
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --transition: 0.25s ease;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background-color: var(--color-purple-deep);
+  color: var(--color-text-primary);
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow-x: hidden;
+}
+
+.page-shell {
+  width: 100%;
+  flex: 1;
+  background-color: var(--color-purple-deep);
+  padding-bottom: 4rem;
+}
+
+.content-section {
+  width: 100%;
+  padding: 2.75rem var(--content-gutter);
+}
+
+.section-heading {
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin-bottom: 1.25rem;
+  color: var(--color-text-primary);
+  border-left: 4px solid var(--color-magenta-dark);
+  padding-left: 0.85rem;
+  text-transform: capitalize;
+}
+
+.badge-dim {
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: #f0abfc;
+  font-weight: 700;
+  font-size: 0.8rem;
+}
+
+.badge-sw {
+  background-color: var(--color-indigo-deep);
+  border: 1px solid var(--color-purple-vivid);
+  color: var(--color-text-primary);
+  font-size: 0.75rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+}
+
+.project-card__tags { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+
+#main-footer {
+  width: 100%;
+  background-color: var(--color-bg-base);
+  border-top: 1px solid var(--color-border-subtle);
+}
+
+.footer-container {
+  width: 100%;
+  padding: 1.5rem var(--content-gutter);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.92rem;
+  color: var(--color-text-secondary);
+}
+
+.footer-socials { display: flex; gap: 1.5rem; }
+.footer-socials a { color: var(--color-text-primary); text-decoration: none; font-weight: 500; }
+.footer-socials a:hover { color: var(--color-toggle-active); }
+
+@media (max-width: 640px) {
+  .footer-container { flex-direction: column; gap: 0.85rem; text-align: center; }
+}

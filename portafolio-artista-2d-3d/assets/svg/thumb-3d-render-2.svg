@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="bg-thumb_3d_render_2_svg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#480082"/>
+      <stop offset="55%" stop-color="#1e0082"/>
+      <stop offset="100%" stop-color="#820050"/>
+    </linearGradient>
+    <radialGradient id="glow-thumb_3d_render_2_svg" cx="75%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#ff2a9d" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#0b0614" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg-thumb_3d_render_2_svg)"/>
+  <rect width="600" height="600" fill="url(#glow-thumb_3d_render_2_svg)"/>
+  <g opacity="0.22" stroke="#ffffff" stroke-width="1.2" fill="none">
+    <circle cx="456.0" cy="210.0" r="192.0"/>
+    <circle cx="144.0" cy="390.0" r="108.0"/>
+    <polygon points="210.0,510.0 312.0,108.0 432.0,510.0"/>
+    <line x1="0" y1="300.0" x2="600" y2="300.0" stroke-dasharray="8 8"/>
+  </g>
+  <rect x="24" y="516" width="552" height="60" rx="8" fill="#0d0618" fill-opacity="0.72" stroke="#720082" stroke-width="1"/>
+  <text x="40" y="544" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#f5f0ff">Laboratorio de Pociones</text>
+  <text x="40" y="564" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#c4b5fd">3D • Renders</text>
+</svg>
