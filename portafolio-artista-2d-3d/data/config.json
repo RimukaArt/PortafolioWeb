@@ -22,8 +22,8 @@
         "name": "Blender",
         "shortCode": "BL",
         "category": "Modelado 3D & Render",
-        "level": 90,
-        "levelLabel": "Avanzado",
+        "level": 80,
+        "levelLabel": "Intermedio - Alto",
         "accentColor": "#f97316",
         "details": "Modelado poligonal, retopología, UVs, rigging básico y render en Cycles/Eevee."
       },
@@ -32,8 +32,8 @@
         "name": "Autodesk Maya",
         "shortCode": "MY",
         "category": "Pipeline 3D & Animación",
-        "level": 80,
-        "levelLabel": "Intermedio - Alto",
+        "level": 65,
+        "levelLabel": "Intermedio",
         "accentColor": "#06b6d4",
         "details": "Modelado hard-surface, limpieza de topología para producción y setup de escenas."
       },
@@ -42,7 +42,7 @@
         "name": "3ds Max",
         "shortCode": "3D",
         "category": "Entornos & Arquitectura",
-        "level": 75,
+        "level": 70,
         "levelLabel": "Intermedio",
         "accentColor": "#14b8a6",
         "details": "Bloqueo modular de escenarios, modificadores paramétricos y exportación a motores."
@@ -52,8 +52,8 @@
         "name": "Adobe Photoshop",
         "shortCode": "PS",
         "category": "Concept Art & Texturas 2D",
-        "level": 95,
-        "levelLabel": "Experto",
+        "level": 70,
+        "levelLabel": "Intermedio",
         "accentColor": "#3b82f6",
         "details": "Pintura digital, hojas de personaje, matte painting, composición y edición de mapas."
       },
@@ -62,8 +62,8 @@
         "name": "Substance 3D Painter",
         "shortCode": "SP",
         "category": "Texturizado PBR",
-        "level": 88,
-        "levelLabel": "Avanzado",
+        "level": 40,
+        "levelLabel": "Bajo",
         "accentColor": "#ef4444",
         "details": "Baking de mapas, materiales inteligentes, hand-painted PBR y exportación para UE5/Unity."
       },
@@ -72,8 +72,8 @@
         "name": "Substance 3D Designer",
         "shortCode": "SD",
         "category": "Materiales Procedurales",
-        "level": 72,
-        "levelLabel": "Intermedio",
+        "level": 30,
+        "levelLabel": "Bajo",
         "accentColor": "#f59e0b",
         "details": "Creación de grafos nodales para superficies tileables, altura, rugosidad y desgaste."
       },
@@ -83,7 +83,7 @@
         "shortCode": "ZB",
         "category": "Escultura Digital",
         "level": 85,
-        "levelLabel": "Avanzado",
+        "levelLabel": "Intermedio - Alto",
         "accentColor": "#e11d48",
         "details": "Esculpido orgánico high-poly, anatomía estilizada, ZRemesher y proyección de detalles."
       },
@@ -92,8 +92,8 @@
         "name": "Unity",
         "shortCode": "UN",
         "category": "Motor de Videojuegos",
-        "level": 82,
-        "levelLabel": "Intermedio - Alto",
+        "level": 50,
+        "levelLabel": "Intermedio",
         "accentColor": "#a855f7",
         "details": "Integración de prefabs, iluminación URP/HDRP, shaders, partículas e implementación UI."
       }
@@ -137,6 +137,11 @@
       "id": "juegos",
       "label": "Juegos",
       "href": "juegos.html"
+    },
+    {
+      "id": "contacto",
+      "label": "Contacto",
+      "href": "contacto.html"
     }
   ],
   "carousels": {
@@ -188,5 +193,16 @@
         "subtitle": "Más de 40 assets 3D modulares e iluminación atmosférica."
       }
     ]
+  },
+  "contact": {
+    "eyebrow": "COLABORACIONES & COMISIONES",
+    "title": "Contacto",
+    "subtitle": "¿Tienes un proyecto en mente, buscas arte 2D/3D o quieres colaborar en un videojuego? Envíame un mensaje directo.",
+    "recipientEmail": "alex.rivera.art@ejemplo.com",
+    "availability": "Disponible para proyectos freelance y estudios",
+    "responseTime": "Tiempo estimado de respuesta: 24 - 48 hrs",
+    "web3forms": {
+      "accessKey": "fea56f71-b7b1-495b-b381-eff271fc6f4b"
+    }
   }
 }

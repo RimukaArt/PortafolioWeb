@@ -35,6 +35,7 @@ class ApiService {
     return artist.softwareSkills || [];
   }
   async getNavigation() { return (await this.getSiteConfig()).navigation; }
+  async getContactInfo() { return (await this.getSiteConfig()).contact || {}; }
   async getCarouselSlides(sectionId = 'arte') {
     const config = await this.getSiteConfig();
     return (config.carousels && config.carousels[sectionId]) || [];
