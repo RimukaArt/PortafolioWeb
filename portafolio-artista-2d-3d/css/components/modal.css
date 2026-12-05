@@ -41,3 +41,13 @@
 .lightbox__info { padding: 1.5rem; }
 .lightbox__info h2 { margin: 0.35rem 0 0.75rem; }
 .lightbox__info p { color: var(--color-text-secondary); margin-bottom: 1rem; }
+
+.lightbox__dialog {
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+@media (max-width: 640px) {
+  .lightbox { padding: 0.75rem; }
+  .lightbox__content img { max-height: 260px; }
+}

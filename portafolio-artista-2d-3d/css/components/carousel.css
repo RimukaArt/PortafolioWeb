@@ -1,6 +1,7 @@
 .hero-carousel {
   position: relative;
   width: 100%;
+  max-width: 100vw;
   height: clamp(280px, 42vh, 460px);
   overflow: hidden;
   background-color: var(--color-indigo-deep);
@@ -9,28 +10,39 @@
 
 .carousel-track {
   display: flex;
+  flex-wrap: nowrap;
   width: 100%;
   height: 100%;
   transition: transform 0.55s cubic-bezier(0.25, 0.8, 0.25, 1);
+  will-change: transform;
 }
 
 .carousel-slide {
   position: relative;
-  min-width: 100%;
+  flex: 0 0 100%;
+  width: 100%;
+  max-width: 100%;
   height: 100%;
-  flex-shrink: 0;
+  overflow: hidden;
 }
 
-.carousel-slide img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.carousel-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
 
 .carousel-slide__caption {
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg, rgba(11, 6, 20, 0.84) 0%, rgba(11, 6, 20, 0.35) 55%, rgba(11, 6, 20, 0.1) 100%);
+  background: linear-gradient(90deg, rgba(11, 6, 20, 0.84) 0%, rgba(11, 6, 20, 0.45) 60%, rgba(11, 6, 20, 0.15) 100%);
   display: flex;
   flex-direction: column;
   justify-content: center;
-  padding: 2rem var(--content-gutter);
+  padding: 2rem calc(var(--content-gutter) + 2.5rem);
+  overflow-wrap: break-word;
 }
 
 .carousel-slide__eyebrow {
@@ -43,7 +55,7 @@
 }
 
 .carousel-slide__title {
-  font-size: clamp(1.5rem, 3.2vw, 2.5rem);
+  font-size: clamp(1.4rem, 3.2vw, 2.5rem);
   font-weight: 800;
   color: #ffffff;
   max-width: 680px;
@@ -53,7 +65,7 @@
 
 .carousel-slide__subtitle {
   color: var(--color-text-secondary);
-  font-size: clamp(0.95rem, 1.3vw, 1.1rem);
+  font-size: clamp(0.92rem, 1.3vw, 1.1rem);
   max-width: 580px;
 }
 
@@ -62,13 +74,13 @@
   top: 50%;
   transform: translateY(-50%);
   z-index: 10;
-  width: 44px;
-  height: 44px;
+  width: 42px;
+  height: 42px;
   border-radius: 50%;
   border: 1px solid var(--color-purple-vivid);
-  background-color: rgba(11, 6, 20, 0.72);
+  background-color: rgba(11, 6, 20, 0.78);
   color: #ffffff;
-  font-size: 1.3rem;
+  font-size: 1.25rem;
   cursor: pointer;
   display: flex;
   align-items: center;
@@ -77,12 +89,12 @@
 }
 
 .carousel-btn:hover { background-color: var(--color-magenta-dark); border-color: #ffffff; }
-.carousel-btn--prev { left: 1rem; }
-.carousel-btn--next { right: 1rem; }
+.carousel-btn--prev { left: 0.85rem; }
+.carousel-btn--next { right: 0.85rem; }
 
 .carousel-dots {
   position: absolute;
-  bottom: 1rem;
+  bottom: 0.9rem;
   left: 50%;
   transform: translateX(-50%);
   z-index: 10;
@@ -104,4 +116,33 @@
   width: 28px;
   background-color: var(--color-toggle-active);
   border-color: var(--color-toggle-active);
+}
+
+@media (max-width: 768px) {
+  .hero-carousel {
+    height: 330px;
+  }
+
+  .carousel-slide__caption {
+    padding: 2rem 3.25rem 2.75rem;
+    background: linear-gradient(180deg, rgba(11, 6, 20, 0.68) 0%, rgba(11, 6, 20, 0.9) 100%);
+  }
+
+  .carousel-slide__title {
+    font-size: clamp(1.15rem, 5vw, 1.55rem);
+  }
+
+  .carousel-slide__subtitle {
+    font-size: 0.88rem;
+    line-height: 1.4;
+  }
+
+  .carousel-btn {
+    width: 34px;
+    height: 34px;
+    font-size: 1rem;
+  }
+
+  .carousel-btn--prev { left: 0.45rem; }
+  .carousel-btn--next { right: 0.45rem; }
 }

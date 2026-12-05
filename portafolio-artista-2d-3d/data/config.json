@@ -1,21 +1,21 @@
 {
   "artist": {
     "brandName": "Portafolio X",
-    "fullName": "Alex Rivera",
-    "role": "Artista Concept 2D & Modelador 3D",
+    "fullName": "Enrique Oliveros",
+    "role": "Artista 2D & Modelador 3D",
     "tagline": "Creación de mundos inmersivos, personajes estilizados y assets listos para producción de videojuegos.",
     "bioShort": "Artista digital especializado en desarrollo visual 2D y esculpido/modelado 3D para videojuegos e industria del entretenimiento. Apasionado por la narrativa visual, el diseño de personajes y la creación de entornos atmosféricos.",
     "heroBanner": {
-      "image": "assets/svg/hero-masterpiece.svg",
+      "image": "https://mlvcjshjsewrdlffwwfp.supabase.co/storage/v1/object/sign/Portafolio_ARTE/Copia%20de%20Copia%20de%205.jpg?token=eyJraWQiOiI2NGExMzgxNi03YWM0LTQyZmQtODUxMi01MjdjNzYxM2M0NTciLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJQb3J0YWZvbGlvX0FSVEUvQ29waWEgZGUgQ29waWEgZGUgNS5qcGciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzk2NDI3Njc3LCJleHAiOjE4Mjc5NjM2Nzd9.4owkXcrrvN7fRebWUEn1wbcLdcpY6vcol5iAwU40dLj8TpUqSVbjbAfsPZEYgNnWx1m_H3tOWlzu4YBTp5ZMbA",
       "eyebrow": "OBRA PRINCIPAL • PORTAFOLIO 2026",
-      "highlightTitle": "Santuario de Cristal Carmesí",
+      "highlightTitle": "El Santuario de la Magia",
       "ctaPrimaryLabel": "Explorar Galería 2D / 3D",
       "ctaPrimaryHref": "arte.html",
       "ctaSecondaryLabel": "Ver Proyectos",
       "ctaSecondaryHref": "#featured-section"
     },
     "logoUrl": "assets/svg/logo.svg",
-    "avatarUrl": "assets/svg/avatar.svg",
+    "avatarUrl": "https://mlvcjshjsewrdlffwwfp.supabase.co/storage/v1/object/sign/Portafolio_ARTE/Copia%20de%20WhatsApp%20Image%202024-12-02%20at%2010.58.43%20AM.jpeg?token=eyJraWQiOiI2NGExMzgxNi03YWM0LTQyZmQtODUxMi01MjdjNzYxM2M0NTciLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJQb3J0YWZvbGlvX0FSVEUvQ29waWEgZGUgV2hhdHNBcHAgSW1hZ2UgMjAyNC0xMi0wMiBhdCAxMC41OC40MyBBTS5qcGVnIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjQyOTEyNSwiZXhwIjoxODI3OTY1MTI1fQ.COlIVfMB_GOVoYoq9o8ZKRq4d8IQYeB7u8HKa-22eBAg1yl7-Wp87-QWogTgNlW5qT-W-NaIT_l5ajjoeiX0fw",
     "softwareSkills": [
       {
         "id": "blender",
@@ -105,15 +105,15 @@
       },
       {
         "name": "Behance",
-        "url": "https://behance.net"
+        "url": "https://www.behance.net/josenolivero"
       },
       {
         "name": "Instagram",
-        "url": "https://instagram.com"
+        "url": "https://www.instagram.com/rimuka_art/"
       },
       {
         "name": "LinkedIn",
-        "url": "https://linkedin.com"
+        "url": "https://www.linkedin.com/in/oliveros-anguiano-jose-enrique-470093327/"
       }
     ]
   },
@@ -148,7 +148,7 @@
     "arte": [
       {
         "image": "assets/svg/slide-arte-1.svg",
-        "eyebrow": "GALERÍA 2D & 3D",
+        "eyebrow": "GALERÍA 2D",
         "title": "Concept Art, Line Art & Pintura Digital",
         "subtitle": "Del boceto inicial al render final de producción."
       },
@@ -160,37 +160,37 @@
       },
       {
         "image": "assets/svg/slide-arte-3.svg",
-        "eyebrow": "LOOKDEV & RENDER",
-        "title": "Iluminación Cinematográfica en Cycles & UE5",
-        "subtitle": "Estudios de materiales, shaders estilizados y composición."
+        "eyebrow": "RENDER 3D",
+        "title": "Iluminación En maya Arnold",
+        "subtitle": "Render de escenario 3D hecho en blender e iluminado en maya."
       }
     ],
     "ui": [
       {
         "image": "assets/svg/slide-ui-1.svg",
         "eyebrow": "GAME UI / UX DESIGN",
-        "title": "Interfaces Inmersivas & Sistemas HUD",
+        "title": "UI de videojuego",
         "subtitle": "Diseño funcional centrado en la experiencia del jugador."
       },
       {
         "image": "assets/svg/slide-ui-2.svg",
-        "eyebrow": "DESIGN SYSTEMS",
-        "title": "Iconografía Vectorial & Menús Diegéticos",
+        "eyebrow": "UI",
+        "title": "UI minijuegos",
         "subtitle": "Prototipado interactivo de alto contraste."
       }
     ],
     "juegos": [
       {
-        "image": "assets/svg/slide-juegos-1.svg",
-        "eyebrow": "VIDEOJUEGOS & PROTOTIPOS",
-        "title": "Echoes of the Violet Abyss",
-        "subtitle": "Dirección de arte, personajes y entornos modulares en Unreal Engine 5."
+        "image": "https://img.itch.zone/aW1nLzIxNTQzNDUyLnBuZw==/315x250%23c/QULrVJ.png",
+        "eyebrow": "Videojuego Indi",
+        "title": "El Clicker",
+        "subtitle": "Juego indi hecho en unity."
       },
       {
-        "image": "assets/svg/slide-juegos-2.svg",
-        "eyebrow": "INDIE GAME DEV",
-        "title": "Crimson Relic: Dungeon Crawler",
-        "subtitle": "Más de 40 assets 3D modulares e iluminación atmosférica."
+        "image": "https://img.itch.zone/aW1nLzMzMDM3NjA5LnBuZw==/347x500/V6jPuO.png",
+        "eyebrow": "Juego en equipo",
+        "title": "Nine Lives Below",
+        "subtitle": "Juego hecho en equipo."
       }
     ]
   },
@@ -198,7 +198,7 @@
     "eyebrow": "COLABORACIONES & COMISIONES",
     "title": "Contacto",
     "subtitle": "¿Tienes un proyecto en mente, buscas arte 2D/3D o quieres colaborar en un videojuego? Envíame un mensaje directo.",
-    "recipientEmail": "alex.rivera.art@ejemplo.com",
+    "recipientEmail": "enriqueoliverosang3@gmail.com",
     "availability": "Disponible para proyectos freelance y estudios",
     "responseTime": "Tiempo estimado de respuesta: 24 - 48 hrs",
     "web3forms": {

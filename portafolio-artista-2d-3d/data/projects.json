@@ -8,11 +8,10 @@
       "featured": true,
       "year": 2026,
       "software": [
-        "Photoshop",
-        "Blender"
+        "Photoshop", "mondongo"
       ],
       "description": "Exploración atmosférica de iluminación púrpura y magenta para un templo subterráneo olvidado.",
-      "thumbnail": "assets/svg/thumb-2d-concept-1.svg",
+      "thumbnail": "https://mlvcjshjsewrdlffwwfp.supabase.co/storage/v1/object/sign/Portafolio_ARTE/Captura%20de%20pantalla%202026-12-04%20170145.png?token=eyJraWQiOiI2NGExMzgxNi03YWM0LTQyZmQtODUxMi01MjdjNzYxM2M0NTciLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJQb3J0YWZvbGlvX0FSVEUvQ2FwdHVyYSBkZSBwYW50YWxsYSAyMDI2LTEyLTA0IDE3MDE0NS5wbmciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzk2NDI3NzQ4LCJleHAiOjE4Mjc5NjM3NDh9.9B0jwTzFyALhx9_pLm5zV6wvndC_K8mRbQFQw9BsiLx7aM-pBPKzDlU7fddt6_YeUkd8FTQlCK0JiGWSFmRvsw",
       "aspectRatio": "square"
     },
     {
@@ -23,13 +22,28 @@
       "featured": true,
       "year": 2026,
       "software": [
-        "Photoshop",
-        "Procreate"
+        "Photoshop"
       ],
       "description": "Diseño de vestuario, paleta de color y variaciones de silueta para protagonista de acción RPG.",
-      "thumbnail": "assets/svg/thumb-2d-concept-2.svg",
+      "thumbnail": "https://mlvcjshjsewrdlffwwfp.supabase.co/storage/v1/object/sign/Portafolio_ARTE/Captura%20de%20pantalla%202026-12-04%20172857.png?token=eyJraWQiOiI2NGExMzgxNi03YWM0LTQyZmQtODUxMi01MjdjNzYxM2M0NTciLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJQb3J0YWZvbGlvX0FSVEUvQ2FwdHVyYSBkZSBwYW50YWxsYSAyMDI2LTEyLTA0IDE3Mjg1Ny5wbmciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzk2NDI3OTExLCJleHAiOjE4Mjc5NjM5MTF9.gfk9U873Aysxx7g9ChTM15jFKXp9KiyqXUHkZvtvzKcted2gwcdict7m0SIxP22wBkDoXeSGOf7_TW3EPxbGdA",
       "aspectRatio": "square"
     },
+ {
+      "id": "art-2d-03",
+      "title": "Valkiria Cibernética - Hoja de Personaje",
+      "dimension": "2D",
+      "category": "concept art",
+      "featured": true,
+      "year": 2026,
+      "software": [
+        "Photoshop"
+      ],
+      "description": "Diseño de vestuario, paleta de color y variaciones de silueta para protagonista de acción RPG.",
+      "thumbnail": "https://mlvcjshjsewrdlffwwfp.supabase.co/storage/v1/object/sign/Portafolio_ARTE/Copia%20de%201%20exploracion.jpg?token=eyJraWQiOiI2NGExMzgxNi03YWM0LTQyZmQtODUxMi01MjdjNzYxM2M0NTciLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJQb3J0YWZvbGlvX0FSVEUvQ29waWEgZGUgMSBleHBsb3JhY2lvbi5qcGciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzk2NDI3OTg4LCJleHAiOjE4Mjc5NjM5ODh9.mhaPrVlj66QM8YKS_DLVYL3G46euJ_lo3yhCANFnNwNRklKu0LQuq_b8SXH5FJz-Ko6z5JhZfU16AwffYGQXcQ",
+      "aspectRatio": "square"
+    },
+
+
     {
       "id": "art-2d-03",
       "title": "Estudio de Tinta: Guerreros del Vacío",
@@ -38,11 +52,10 @@
       "featured": false,
       "year": 2025,
       "software": [
-        "Procreate",
-        "Clip Studio Paint"
+        "Photoshop"
       ],
       "description": "Línea limpia y alto contraste enfocada en dinamismo anatómico y lectura de formas.",
-      "thumbnail": "assets/svg/thumb-2d-line-1.svg",
+      "thumbnail": "https://mlvcjshjsewrdlffwwfp.supabase.co/storage/v1/object/sign/Portafolio_ARTE/Captura%20de%20pantalla%202026-12-04%20172835.png?token=eyJraWQiOiI2NGExMzgxNi03YWM0LTQyZmQtODUxMi01MjdjNzYxM2M0NTciLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJQb3J0YWZvbGlvX0FSVEUvQ2FwdHVyYSBkZSBwYW50YWxsYSAyMDI2LTEyLTA0IDE3MjgzNS5wbmciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzk2NDI4MjM2LCJleHAiOjE4Mjc5NjQyMzZ9.M79VuVRQjnxet5tcp1xOahDkvfJBRgkVcy0qJ1itVTfSH66IQkuLOpYGM8pIMyELuaCtPvDx03yfecqbXa9Dfw",
       "aspectRatio": "square"
     },
     {
@@ -53,41 +66,60 @@
       "featured": false,
       "year": 2025,
       "software": [
-        "Procreate"
+        "Photoshop"
       ],
       "description": "Exploración morfológica de fauna bioluminiscente mediante line art expresivo.",
-      "thumbnail": "assets/svg/thumb-2d-line-2.svg",
+      "thumbnail": "https://mlvcjshjsewrdlffwwfp.supabase.co/storage/v1/object/sign/Portafolio_ARTE/Copia%20de%20Sketch%20Para%20Pasillo%20conector%20y%20bosque%20lejano.png?token=eyJraWQiOiI2NGExMzgxNi03YWM0LTQyZmQtODUxMi01MjdjNzYxM2M0NTciLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJQb3J0YWZvbGlvX0FSVEUvQ29waWEgZGUgU2tldGNoIFBhcmEgUGFzaWxsbyBjb25lY3RvciB5IGJvc3F1ZSBsZWphbm8ucG5nIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjQyODI4MywiZXhwIjoxODI3OTY0MjgzfQ.pp4bOHArELhb4yP3Ft_AGFdk3tb9DOHYawRs5cRI9Ph4dHoorUMtoBTgYr3FhE4Cjj3jSSkpqnZbKXCE9RFW0A",
       "aspectRatio": "square"
     },
+    
+
+
     {
       "id": "art-2d-05",
-      "title": "Retrato Nocturno: La Hechicera",
+      "title": "El Santuario de la Magia",
       "dimension": "2D",
       "category": "Render",
       "featured": true,
       "year": 2026,
       "software": [
-        "Photoshop"
+        "Maya",
+        "Blender"
       ],
       "description": "Pintura digital finalizada con énfasis en subsurface scattering e iluminación de rebote magenta.",
-      "thumbnail": "assets/svg/thumb-2d-render-1.svg",
+      "thumbnail": "https://mlvcjshjsewrdlffwwfp.supabase.co/storage/v1/object/sign/Portafolio_ARTE/Copia%20de%20Guante%20explosivo.png?token=eyJraWQiOiI2NGExMzgxNi03YWM0LTQyZmQtODUxMi01MjdjNzYxM2M0NTciLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJQb3J0YWZvbGlvX0FSVEUvQ29waWEgZGUgR3VhbnRlIGV4cGxvc2l2by5wbmciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzk2NDI4MzU3LCJleHAiOjE4Mjc5NjQzNTd9.0DSqALzRKet0FNn4XIvYbdwsFuRZTD1RBd_EvyS5XnsNNoIIebLzUn2i8eI8_-Z31Tf5MEDksXD1cD1N9BLzXA",
       "aspectRatio": "square"
     },
     {
       "id": "art-2d-06",
-      "title": "Ciudadela Astral al Amanecer",
+      "title": "Puerta para menu",
       "dimension": "2D",
       "category": "Render",
       "featured": false,
       "year": 2025,
       "software": [
-        "Photoshop",
         "Blender"
       ],
       "description": "Key art promocional combinando matte painting y bloqueos 3D.",
-      "thumbnail": "assets/svg/thumb-2d-render-2.svg",
+      "thumbnail": "https://mlvcjshjsewrdlffwwfp.supabase.co/storage/v1/object/sign/Portafolio_ARTE/Copia%20de%20pacman.png?token=eyJraWQiOiI2NGExMzgxNi03YWM0LTQyZmQtODUxMi01MjdjNzYxM2M0NTciLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJQb3J0YWZvbGlvX0FSVEUvQ29waWEgZGUgcGFjbWFuLnBuZyIsInNjb3BlIjoiZG93bmxvYWQiLCJpYXQiOjE3OTY0MjgzODUsImV4cCI6MTgyNzk2NDM4NX0.XqqjJ78BqlK9tUKsLf6IGP79qx_l3xLgtdTldUBlyOdKwJA5vnCj9rg-2HPsj9GawwCNsuOEW-TKcFY9wSP6Dg",
       "aspectRatio": "square"
     },
+{
+      "id": "art-2d-07",
+      "title": "Puerta para menu",
+      "dimension": "2D",
+      "category": "Render",
+      "featured": false,
+      "year": 2025,
+      "software": [
+        "Blender"
+      ],
+      "description": "Key art promocional combinando matte painting y bloqueos 3D.",
+      "thumbnail": "https://mlvcjshjsewrdlffwwfp.supabase.co/storage/v1/object/sign/Portafolio_ARTE/Copia%20de%201.png?token=eyJraWQiOiI2NGExMzgxNi03YWM0LTQyZmQtODUxMi01MjdjNzYxM2M0NTciLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJQb3J0YWZvbGlvX0FSVEUvQ29waWEgZGUgMS5wbmciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzk2NDI4NDUwLCJleHAiOjE4Mjc5NjQ0NTB9.gaPF007n5g7i8OLWuZEobRXte97_XMemlIQZRQ8IN8Zw3EsixMnvvEGxgfn1tN0zB6Cdf9bSJVyS2z4ASEesag",
+      "aspectRatio": "square"
+    },
+
+
     {
       "id": "art-3d-01",
       "title": "Altar Arcano - Blockout & Concept 3D",
@@ -96,11 +128,10 @@
       "featured": false,
       "year": 2026,
       "software": [
-        "Blender",
-        "Photoshop"
+        "Blender"
       ],
       "description": "Previsualización espacial 3D con overpaint para validar escala y composición.",
-      "thumbnail": "assets/svg/thumb-3d-concept-1.svg",
+      "thumbnail": "https://mlvcjshjsewrdlffwwfp.supabase.co/storage/v1/object/sign/Portafolio_ARTE/Copia%20de%20avance%20bloqueo%20de%20personaje%20y%20mejor.png?token=eyJraWQiOiI2NGExMzgxNi03YWM0LTQyZmQtODUxMi01MjdjNzYxM2M0NTciLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJQb3J0YWZvbGlvX0FSVEUvQ29waWEgZGUgYXZhbmNlIGJsb3F1ZW8gZGUgcGVyc29uYWplIHkgbWVqb3IucG5nIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjQyODYzMiwiZXhwIjoxODI3OTY0NjMyfQ.-96-sk5mWr-IktucRhX0bn92lhJ4mHjuTmNKs94ouuPq6cVEJpLGkEBilAHE6eOXtd6HK_KTCpEnSzRlVHDIcA",
       "aspectRatio": "square"
     },
     {
@@ -115,7 +146,7 @@
         "Substance Painter"
       ],
       "description": "Concepto hard-surface modular pensado para animación mecánica.",
-      "thumbnail": "assets/svg/thumb-3d-concept-2.svg",
+      "thumbnail": "https://mlvcjshjsewrdlffwwfp.supabase.co/storage/v1/object/sign/Portafolio_ARTE/Copia%20de%20portal%202.png?token=eyJraWQiOiI2NGExMzgxNi03YWM0LTQyZmQtODUxMi01MjdjNzYxM2M0NTciLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJQb3J0YWZvbGlvX0FSVEUvQ29waWEgZGUgcG9ydGFsIDIucG5nIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjQyODY3NSwiZXhwIjoxODI3OTY0Njc1fQ.TNsZVuu9-zhLZ0Pplz88IQv52c-HB3Y95D8gxS7zuiY-A-WzskDfVwQ_f7VzRsk9tHbM7V036ggpl3b7F_ePxQ",
       "aspectRatio": "square"
     },
     {
@@ -131,7 +162,7 @@
         "Substance Designer"
       ],
       "description": "Entorno modular iluminado en tiempo real en Unity URP y materiales procedurales.",
-      "thumbnail": "assets/svg/thumb-3d-env-1.svg",
+      "thumbnail": "https://mlvcjshjsewrdlffwwfp.supabase.co/storage/v1/object/sign/Portafolio_ARTE/Copia%20de%20camara%201.png?token=eyJraWQiOiI2NGExMzgxNi03YWM0LTQyZmQtODUxMi01MjdjNzYxM2M0NTciLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJQb3J0YWZvbGlvX0FSVEUvQ29waWEgZGUgY2FtYXJhIDEucG5nIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjQyODcxOCwiZXhwIjoxODI3OTY0NzE4fQ.w9NpIjJMyPDAX76tUwO5Qg7oGwMOoF1sG0b4KA-txY3JNAfFiCUP40M-ZIPG6Cd56snodijnEHgWmXtZWfyR0w",
       "aspectRatio": "square"
     },
     {
@@ -146,7 +177,7 @@
         "Unity"
       ],
       "description": "Escenario cyberpunk atmosférico con niebla volumétrica y reflejos húmedos.",
-      "thumbnail": "assets/svg/thumb-3d-env-2.svg",
+      "thumbnail": "https://mlvcjshjsewrdlffwwfp.supabase.co/storage/v1/object/sign/Portafolio_ARTE/Copia%20de%20marcos.png?token=eyJraWQiOiI2NGExMzgxNi03YWM0LTQyZmQtODUxMi01MjdjNzYxM2M0NTciLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJQb3J0YWZvbGlvX0FSVEUvQ29waWEgZGUgbWFyY29zLnBuZyIsInNjb3BlIjoiZG93bmxvYWQiLCJpYXQiOjE3OTY0Mjg3NDQsImV4cCI6MTgyNzk2NDc0NH0.TWcuGFNSalqv_J5gTOmETTkTxcd6rr2b0t3gWe4cMerO9Y101NTF5lFwDX4QyZcjCf7lXhxW6eHpgL1A2jLmYA",
       "aspectRatio": "square"
     },
     {
@@ -162,7 +193,7 @@
         "Substance Painter"
       ],
       "description": "Personaje estilizado game-ready (28k tris) con rigging facial básico.",
-      "thumbnail": "assets/svg/thumb-3d-char-1.svg",
+      "thumbnail": "https://mlvcjshjsewrdlffwwfp.supabase.co/storage/v1/object/sign/Portafolio_ARTE/Copia%20de%20Captura%20de%20pantalla%202025-03-12%20223752.png?token=eyJraWQiOiI2NGExMzgxNi03YWM0LTQyZmQtODUxMi01MjdjNzYxM2M0NTciLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJQb3J0YWZvbGlvX0FSVEUvQ29waWEgZGUgQ2FwdHVyYSBkZSBwYW50YWxsYSAyMDI1LTAzLTEyIDIyMzc1Mi5wbmciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzk2NDI4ODIwLCJleHAiOjE4Mjc5NjQ4MjB9.wuBOPPkPRWDm85NfPqTKX4RGOcGH4cWV55pBxabQmyMwkXuqG6fiSVsJrPP9rqh6aqeTmUykgge_pd4ufJAAmA",
       "aspectRatio": "square"
     },
     {
@@ -178,7 +209,7 @@
         "Substance Painter"
       ],
       "description": "Personaje NPC con texturas hand-painted y shaders metálicos estilizados.",
-      "thumbnail": "assets/svg/thumb-3d-char-2.svg",
+      "thumbnail": "https://mlvcjshjsewrdlffwwfp.supabase.co/storage/v1/object/sign/Portafolio_ARTE/Copia%20de%20kirby%20x100.png?token=eyJraWQiOiI2NGExMzgxNi03YWM0LTQyZmQtODUxMi01MjdjNzYxM2M0NTciLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJQb3J0YWZvbGlvX0FSVEUvQ29waWEgZGUga2lyYnkgeDEwMC5wbmciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzk2NDI4ODQ1LCJleHAiOjE4Mjc5NjQ4NDV9.4iMbJeD9RjfJZkbL1jRM-nX5VD8L_QNjDqCyka71ZZrit2Sji4mVAQKs15iRubIwm7UCoRvPgjbRCoZDvHeM5w",
       "aspectRatio": "square"
     },
     {
@@ -194,7 +225,7 @@
         "Substance Painter"
       ],
       "description": "Set de props hero para inventario interactivo con mapas PBR 4K.",
-      "thumbnail": "assets/svg/thumb-3d-asset-1.svg",
+      "thumbnail": "https://mlvcjshjsewrdlffwwfp.supabase.co/storage/v1/object/sign/Portafolio_ARTE/Copia%20de%20tyran%20con%20cadenas.png?token=eyJraWQiOiI2NGExMzgxNi03YWM0LTQyZmQtODUxMi01MjdjNzYxM2M0NTciLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJQb3J0YWZvbGlvX0FSVEUvQ29waWEgZGUgdHlyYW4gY29uIGNhZGVuYXMucG5nIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjQyODg5NSwiZXhwIjoxODI3OTY0ODk1fQ.EYTdWZdoQ7yZaynvZYhEnf4-7Ti41tBdZnPxaD7G_Gm67gCHmOq00XUxLYwYv7ZVGOAIfX-1tAXort4eGq8GWw",
       "aspectRatio": "square"
     },
     {
@@ -209,7 +240,7 @@
         "Substance Painter"
       ],
       "description": "Arma cuerpo a cuerpo optimizada para motores móviles y PC.",
-      "thumbnail": "assets/svg/thumb-3d-asset-2.svg",
+      "thumbnail": "https://mlvcjshjsewrdlffwwfp.supabase.co/storage/v1/object/sign/Portafolio_ARTE/Copia%20de%201%20Arma%20color.png?token=eyJraWQiOiI2NGExMzgxNi03YWM0LTQyZmQtODUxMi01MjdjNzYxM2M0NTciLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJQb3J0YWZvbGlvX0FSVEUvQ29waWEgZGUgMSBBcm1hIGNvbG9yLnBuZyIsInNjb3BlIjoiZG93bmxvYWQiLCJpYXQiOjE3OTY0Mjg5MTksImV4cCI6MTgyNzk2NDkxOX0.7CNYMh5HIDcS9cWGJI_ryBXCV3aLlZTVOGiApZbMPL5Ec8YEqInk6G7N7jcD8XtRRKt301OE-iQ3eldUUWVgvA",
       "aspectRatio": "square"
     },
     {
@@ -223,7 +254,7 @@
         "ZBrush"
       ],
       "description": "Escultura orgánica detallada centrada en anatomía estilizada y desgaste en piedra.",
-      "thumbnail": "assets/svg/thumb-3d-sculpt-1.svg",
+      "thumbnail": "https://mlvcjshjsewrdlffwwfp.supabase.co/storage/v1/object/sign/Portafolio_ARTE/Copia%20de%20tyran%20con%20cadenas.png?token=eyJraWQiOiI2NGExMzgxNi03YWM0LTQyZmQtODUxMi01MjdjNzYxM2M0NTciLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJQb3J0YWZvbGlvX0FSVEUvQ29waWEgZGUgdHlyYW4gY29uIGNhZGVuYXMucG5nIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjQyODk3MCwiZXhwIjoxODI3OTY0OTcwfQ.h6LeiDLix6WbGqmN_vOYRkMlpt-KOQ6a6t7TaHwr10lWv7qXTCVIp8WUrzo5-AD1Gq8Jua-ncJEbvtQGDjQfSw",
       "aspectRatio": "wide"
     },
     {
@@ -238,7 +269,7 @@
         "Blender"
       ],
       "description": "Escultura digital de criatura completa con presentación clay y matcap.",
-      "thumbnail": "assets/svg/thumb-3d-sculpt-2.svg",
+      "thumbnail": "https://mlvcjshjsewrdlffwwfp.supabase.co/storage/v1/object/sign/Portafolio_ARTE/Copia%20de%20Yoimiya%20color.png?token=eyJraWQiOiI2NGExMzgxNi03YWM0LTQyZmQtODUxMi01MjdjNzYxM2M0NTciLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJQb3J0YWZvbGlvX0FSVEUvQ29waWEgZGUgWW9pbWl5YSBjb2xvci5wbmciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzk2NDI4OTk2LCJleHAiOjE4Mjc5NjQ5OTZ9.3E9eicT7QyslWxsWmlzbIlPlP3inHUQ8rKsHf-C_T7RKspCBQ8zgAyLBwYUv0q1-Xnp0lodNzOKOO5Pf0nPCpg",
       "aspectRatio": "wide"
     },
     {
@@ -253,7 +284,7 @@
         "Photoshop"
       ],
       "description": "Render cinematográfico con iluminación dramática de tres puntos y postprocesado.",
-      "thumbnail": "assets/svg/thumb-3d-render-1.svg",
+      "thumbnail": "https://mlvcjshjsewrdlffwwfp.supabase.co/storage/v1/object/sign/Portafolio_ARTE/Copia%20de%20Copia%20de%206.jpg?token=eyJraWQiOiI2NGExMzgxNi03YWM0LTQyZmQtODUxMi01MjdjNzYxM2M0NTciLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJQb3J0YWZvbGlvX0FSVEUvQ29waWEgZGUgQ29waWEgZGUgNi5qcGciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzk2NDI5MjE2LCJleHAiOjE4Mjc5NjUyMTZ9.gIbaz3WDQsKqTmli2FPARBgBfm05ohhVaSKaXrGiBh6D7jU9I25zkkR2hWndq5UPZ_LQ8Hn7NGHOpKsr-XL6Kg",
       "aspectRatio": "square"
     },
     {
@@ -268,7 +299,7 @@
         "Substance Designer"
       ],
       "description": "Estudio de materiales translúcidos, vidrio y emisión en tiempo real.",
-      "thumbnail": "assets/svg/thumb-3d-render-2.svg",
+      "thumbnail": "https://mlvcjshjsewrdlffwwfp.supabase.co/storage/v1/object/sign/Portafolio_ARTE/Copia%20de%20Render%203.png?token=eyJraWQiOiI2NGExMzgxNi03YWM0LTQyZmQtODUxMi01MjdjNzYxM2M0NTciLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJQb3J0YWZvbGlvX0FSVEUvQ29waWEgZGUgUmVuZGVyIDMucG5nIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjQyOTI2NiwiZXhwIjoxODI3OTY1MjY2fQ.vzeeHy1QZelL2iKSOBf3IwRDuB0GqNMHB26F4gCYNeZWGNMBxJ8pvNg7nc92YLl2n1FVt5pQGWjgP5J9QhuwgA",
       "aspectRatio": "square"
     }
   ],
@@ -283,7 +314,7 @@
         "Unity"
       ],
       "summary": "Sistema de interfaz modular para RPG de fantasía oscura. Diseñado con jerarquía visual clara, iconografía vectorial personalizada y estados interactivos de alto contraste.",
-      "thumbnail": "assets/svg/ui-project-1.svg"
+      "thumbnail": "https://mlvcjshjsewrdlffwwfp.supabase.co/storage/v1/object/sign/Portafolio_ARTE/Copia%20de%20Sketch%20para%20personaje%20Tiny%20Quest.png?token=eyJraWQiOiI2NGExMzgxNi03YWM0LTQyZmQtODUxMi01MjdjNzYxM2M0NTciLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJQb3J0YWZvbGlvX0FSVEUvQ29waWEgZGUgU2tldGNoIHBhcmEgcGVyc29uYWplIFRpbnkgUXVlc3QucG5nIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5NjQyOTMwOSwiZXhwIjoxODI3OTY1MzA5fQ.C_21WyOqFkXPqkD6M7URi4-Khiyok0CD9OkE9Ni_i3Z_4Umh5HSlB9HwFV8P0TmLTubiBwkeqewLbp6kVSpSVw"
     },
     {
       "id": "ui-02",
@@ -295,29 +326,29 @@
         "Unity"
       ],
       "summary": "Interfaz de tienda y biblioteca de videojuegos inspirada en plataformas digitales modernas con tarjetas de alto impacto visual.",
-      "thumbnail": "assets/svg/ui-project-2.svg"
+      "thumbnail": "https://mlvcjshjsewrdlffwwfp.supabase.co/storage/v1/object/sign/Portafolio_ARTE/Captura%20de%20pantalla%202026-12-04%20170145.png?token=eyJraWQiOiI2NGExMzgxNi03YWM0LTQyZmQtODUxMi01MjdjNzYxM2M0NTciLCJhbGciOiJFUzI1NiJ9.eyJ1cmwiOiJQb3J0YWZvbGlvX0FSVEUvQ2FwdHVyYSBkZSBwYW50YWxsYSAyMDI2LTEyLTA0IDE3MDE0NS5wbmciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzk2NDI5MzU2LCJleHAiOjE4Mjc5NjUzNTZ9.yiDv7_D6qVpS_5S2cgKu3osdhCVE_4qUSCFGk00jY68_qKB5US9R1w3XExjTsq158WSGVnD0W_eKKjjfLzuFkA"
     }
   ],
   "gamesShowcase": [
     {
       "id": "game-01",
-      "title": "Echoes of the Violet Abyss",
-      "genre": "Action Platformer 2.5D",
-      "role": "Lead 2D/3D Artist & UI Designer",
-      "engine": "Unity URP",
-      "year": 2026,
-      "summary": "Videojuego de exploración y plataformas en un mundo subterráneo cristalino. Responsable de la dirección de arte, modelado de personajes principales, entornos modulares y diseño de interfaz.",
-      "thumbnail": "assets/svg/game-project-1.svg"
+      "title": "El Clicker",
+      "genre": "Clicker 2D",
+      "role": "Indi",
+      "engine": "Unity",
+      "year": 2025,
+      "summary": "Videojuego progresivo de clicks 2D con ligero combate.",
+      "thumbnail": "https://img.itch.zone/aW1nLzIxNTQzNDUyLnBuZw==/315x250%23c/QULrVJ.png"
     },
     {
       "id": "game-02",
-      "title": "Crimson Relic: Dungeon Crawler",
-      "genre": "Roguelike Isométrico 3D",
-      "role": "Environment & Prop Artist",
-      "engine": "Unity HDRP",
-      "year": 2025,
-      "summary": "Proyecto indie enfocado en combate táctico por turnos. Creación de más de 40 assets modulares de mazmorra, shaders estilizados e iluminación atmosférica.",
-      "thumbnail": "assets/svg/game-project-2.svg"
+      "title": "Nine Lives Below",
+      "genre": "Aventura",
+      "role": "Animador del perro",
+      "engine": "Unity",
+      "year": 2026,
+      "summary": "Proyecto indie en equipo.",
+      "thumbnail": "https://img.itch.zone/aW1nLzMzMDM3NjA5LnBuZw==/original/8eFvGu.png"
     }
   ]
 }

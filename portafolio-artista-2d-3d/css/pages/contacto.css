@@ -202,3 +202,17 @@ textarea.form-control {
     width: 100%;
   }
 }
+
+@media (max-width: 420px) {
+  .captcha-wrapper {
+    overflow: hidden;
+  }
+  .captcha-wrapper iframe,
+  .h-captcha {
+    transform: scale(0.88);
+    transform-origin: left center;
+  }
+  .contact-direct-mail {
+    word-break: break-word;
+  }
+}

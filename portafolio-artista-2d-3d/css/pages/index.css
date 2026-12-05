@@ -189,9 +189,43 @@
 
 .artist-intro__avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
 
-@media (max-width: 768px) {
-  .hero-showcase { min-height: 85vh; }
-  .hero-artwork-tag { position: static; margin: 0 var(--content-gutter) 2rem; text-align: left; }
+@media (max-width: 1024px) {
+  .hero-showcase {
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    min-height: auto;
+    padding-bottom: 2.5rem;
+  }
+
+  .hero-showcase__content {
+    padding: 3rem var(--content-gutter) 1.5rem;
+  }
+
+  .hero-artwork-tag {
+    position: relative;
+    right: auto;
+    bottom: auto;
+    margin: 0 var(--content-gutter);
+    text-align: left;
+    max-width: calc(100% - (var(--content-gutter) * 2));
+  }
+}
+
+@media (max-width: 640px) {
+  .hero-actions {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .btn-hero-primary,
+  .btn-hero-secondary {
+    text-align: center;
+    padding: 0.85rem 1.4rem;
+    white-space: nowrap;
+  }
+
   .artist-intro { grid-template-columns: 1fr; }
   .artist-intro__avatar { justify-self: start; max-width: 260px; }
 }
